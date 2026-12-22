@@ -17,6 +17,7 @@ nav:
   - Running Jobs:
     - Slurm Basics: running-jobs/slurm-basics.md
     - GPU Jobs: running-jobs/gpu-jobs.md
+    - Idle GPU Jobs: running-jobs/idle-gpu-jobs.md
     - CPU Jobs: running-jobs/cpu-jobs.md
 #    - Job Arrays: running-jobs/job-arrays.md
     - Monitoring: running-jobs/monitoring.md
