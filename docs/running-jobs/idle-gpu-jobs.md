@@ -105,6 +105,7 @@ Yes, through your [support team](../getting-help.md). See [Exemptions](#exemptio
 **I received a warning email. Was my job cancelled?**
 No. During the notification-only period, jobs are not cancelled. The email shows what would happen once enforcement starts. The cancellation time it names applies only after the announced enforcement date.
 
-## Related pages
+## See Also
 
-- [Getting Help](getting-help.md)
+- [GPU Jobs](gpu-jobs.md)
+- [Getting Help](../getting-help.md)

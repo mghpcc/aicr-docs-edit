@@ -125,3 +125,4 @@ print(torch.cuda.get_device_name(0))   # GPU model name
 - [Distributed Training](../ai-tools/distributed-training.md) — scaling beyond one node
  -->
 - [Slurm Basics](slurm-basics.md) — general job submission
+- [Idle GPU Jobs](idle-gpu-jobs.md) 
