@@ -44,7 +44,7 @@ Both invite you to fix the job or contact your institution's [support team](../g
 1. **Check the job.** Is the code running on the GPU, or did it fall back to the CPU, stall on data loading, or fail quietly?
 2. **Fix or stop it.** Cancel the job (`scancel <jobid>`) if it is not doing useful GPU work, and resubmit once fixed.
 3. **Request only what you use.** If one GPU is idle, resubmit with fewer GPUs.
-4. **Ask for help.** Contact your institution's [support team](../getting-help.md)s (see [Getting Help](getting-help.md)).
+4. **Ask for help.** Contact your institution's [support team](../getting-help.md).
 
 ### Checking GPU activity
 
