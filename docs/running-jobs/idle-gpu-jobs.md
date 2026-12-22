@@ -71,7 +71,7 @@ srun --jobid=<jobid> --overlap nvidia-smi
 
 ## Exemptions
 
-Some legitimate workflows have unavoidable idle GPU periods. If yours does, **contact your [support team](../getting-help.md)**. They can discuss your workflow, help you restructure it, and, at their discretion, exempt you from automatic cancellation. 
+If your worflow has unavoidable idle GPU periods, **contact your [support team](../getting-help.md)**. They can discuss your workflow, help you restructure it, and, at their discretion, exempt you from automatic cancellation. 
 
 An exemption means you have discussed your workflow with your support team, have tried to fix the job, and use GPUs responsibly. It is not blanket approval for a particular process.
 
